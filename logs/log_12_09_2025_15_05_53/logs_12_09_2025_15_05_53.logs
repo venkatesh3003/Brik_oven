@@ -1,0 +1,7 @@
+2025-09-12 15:05:53,610 - conftest.py:[57] - [INFO] - test run started. logging to D:\python\Brik_oven\logs\log_12_09_2025_15_05_53\logs_12_09_2025_15_05_53.logs
+2025-09-12 15:06:13,626 - base_page.py:[48] - [INFO] - Title displayed
+2025-09-12 15:06:18,164 - base_page.py:[34] - [INFO] - input sent successfully: ('xpath', "//input[@name='email']")
+2025-09-12 15:06:18,174 - home_page.py:[13] - [INFO] - entered mail_id
+2025-09-12 15:06:19,153 - base_page.py:[48] - [INFO] - Title displayed
+2025-09-12 15:06:19,405 - base_page.py:[22] - [INFO] - Element clicked successfully: ('xpath', "//button[@type='submit']")
+2025-09-12 15:06:22,401 - conftest.py:[59] - [INFO] - test run finished
