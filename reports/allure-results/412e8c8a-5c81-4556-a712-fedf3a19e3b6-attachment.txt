@@ -1,0 +1,7 @@
+[32mINFO    [0m root:base_page.py:48 Title displayed
+[32mINFO    [0m root:base_page.py:34 input sent successfully: ('xpath', "//input[@name='email']")
+[32mINFO    [0m root:home_page.py:16 entered mail_id
+[32mINFO    [0m root:base_page.py:48 Title displayed
+[32mINFO    [0m root:base_page.py:22 Element clicked successfully: ('xpath', "//button[@type='submit']")
+[1m[31mERROR   [0m root:base_page.py:45 Element is not located
+[32mINFO    [0m root:conftest.py:61 test run finished

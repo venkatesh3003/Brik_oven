@@ -1,0 +1,8 @@
+2025-12-01 14:30:59,766 - conftest.py:[59] - [INFO] - test run started. logging to D:\Frames\Brik_oven\logs\log_01_12_2025_14_30_59\logs_01_12_2025_14_30_59.logs
+2025-12-01 14:31:09,083 - base_page.py:[48] - [INFO] - Title displayed
+2025-12-01 14:31:12,077 - base_page.py:[34] - [INFO] - input sent successfully: ('xpath', "//input[@name='email']")
+2025-12-01 14:31:12,078 - home_page.py:[16] - [INFO] - entered mail_id
+2025-12-01 14:31:12,434 - base_page.py:[48] - [INFO] - Title displayed
+2025-12-01 14:31:12,471 - base_page.py:[22] - [INFO] - Element clicked successfully: ('xpath', "//button[@type='submit']")
+2025-12-01 14:31:33,402 - base_page.py:[45] - [ERROR] - Element is not located
+2025-12-01 14:31:33,707 - conftest.py:[61] - [INFO] - test run finished
